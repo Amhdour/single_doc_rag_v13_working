@@ -1,0 +1,1 @@
+# Sample Doc\n\nThis is a sample doc used by the working scaffold.
